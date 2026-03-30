@@ -13,10 +13,14 @@
     "require-dev": {
         "fakerphp/faker": "^1.23",
         "laravel/pail": "^1.2.5",
-        "laravel/pint": "^1.27",
+        "laravel/pint": "^1.29",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
-        "phpunit/phpunit": "^12.5.12"
+        "nunomaduro/larastan": "^3.9",
+        "pestphp/pest": "^4.4",
+        "phpunit/phpunit": "^12.5.12",
+        "rector/rector": "^2.3",
+        "symplify/easy-coding-standard": "^13.0"
     },
     "autoload": {
         "psr-4": {
@@ -64,7 +68,8 @@
         ],
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
-        ]
+        ],
+        "code-quality": "php artisan optimize:clear && rector process --clear-cache && ecs --fix --clear-cache && pint && npm run eslint-fix && phpstan analyse && pest && @php -r \"echo PHP_EOL . 'Congrats! All good. You can push now.' . PHP_EOL;\""
     },
     "extra": {
         "laravel": {

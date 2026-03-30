@@ -4,12 +4,19 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
-        "dev": "vite"
+        "dev": "vite",
+        "eslint": "eslint resources/js --ext .js,.vue",
+        "eslint-fix": "eslint resources/js --ext .js,.vue --fix"
     },
     "devDependencies": {
+        "@eslint/js": "^10.0.1",
         "@tailwindcss/vite": "^4.0.0",
         "axios": "^1.11.0",
         "concurrently": "^9.0.1",
+        "eslint": "^10.1.0",
+        "eslint-plugin-node": "^11.1.0",
+        "eslint-plugin-vue": "^10.8.0",
+        "globals": "^17.4.0",
         "laravel-vite-plugin": "^3.0.0",
         "tailwindcss": "^4.0.0",
         "vite": "^8.0.0"
